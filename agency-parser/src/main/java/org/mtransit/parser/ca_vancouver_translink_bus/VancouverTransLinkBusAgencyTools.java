@@ -57,12 +57,6 @@ public class VancouverTransLinkBusAgencyTools extends DefaultAgencyTools {
 		return super.excludeRoute(gRoute);
 	}
 
-	@NotNull
-	@Override
-	public Integer getAgencyRouteType() {
-		return MAgency.ROUTE_TYPE_BUS;
-	}
-
 	private static final String N = "N";
 	private static final String R = "R";
 
@@ -119,16 +113,6 @@ public class VancouverTransLinkBusAgencyTools extends DefaultAgencyTools {
 	@Override
 	public boolean defaultAgencyColorEnabled() {
 		return true;
-	}
-
-	private static final String AGENCY_COLOR_BLUE = "0761A5"; // BLUE (merge)
-
-	private static final String AGENCY_COLOR = AGENCY_COLOR_BLUE;
-
-	@NotNull
-	@Override
-	public String getAgencyColor() {
-		return AGENCY_COLOR;
 	}
 
 	private static final String NIGHT_BUS_COLOR = "062F53"; // DARK BLUE (from PDF map)
