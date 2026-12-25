@@ -3,9 +3,10 @@
     "other_known_route_type_ids": [
         0,
         1,
+        2,
         4
     ],
-    "other_known_route_type_ids_comment": "Ferry & Train agency module(s) released",
+    "other_known_route_type_ids_comment": "Ferry, Light Rail & Train agency module(s) released",
     "default_color": "0761A5",
     "default_color_comment": "BLUE (merge)"
 }
